@@ -42,3 +42,7 @@ out/
 # macOS & Windows
 .DS_Store
 Thumbs.db
+
+# Database userdata
+.env
+application-local.properties
